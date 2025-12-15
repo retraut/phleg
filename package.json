@@ -18,7 +18,7 @@
     "test:local": "npm run test:local --workspace=@phleg/cli"
   },
   "devDependencies": {
-    "@types/node": "^20.0.0",
+    "@types/node": "^20.19.27",
     "typescript": "^5.0.0",
     "prettier": "^3.0.0",
     "eslint": "^8.0.0",
